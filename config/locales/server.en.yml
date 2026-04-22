@@ -1,0 +1,14 @@
+en:
+  site_settings:
+    qotd_enabled: "Enable the QOTD plugin."
+    qotd_allowed_groups: "Groups (besides staff) that can access /qotd."
+    qotd_post_time: "Time of day (HH:MM, server local) to publish the scheduled QOTD."
+    qotd_category_id: "Category where QOTDs are posted."
+    qotd_default_tags: "Tags applied to every QOTD topic."
+    qotd_template: "Boilerplate markdown. Use {{title}}, {{question}}, {{hint}} placeholders."
+    qotd_ai_agent_id: "Discourse AI Agent ID used by the Ask AI button."
+    qotd_ai_history_samples: "How many recent QOTDs to send as context to the AI."
+    qotd_ai_suggestions_count: "How many suggestions to request from the AI."
+  qotd:
+    ai_not_configured: "Discourse AI agent is not configured for QOTD."
+    ai_plugin_missing: "Discourse AI plugin is not installed."

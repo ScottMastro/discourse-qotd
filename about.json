@@ -1,0 +1,6 @@
+{
+  "name": "discourse-qotd",
+  "id": "discourse-qotd",
+  "version": "0.1.0",
+  "description": "Schedule and publish a daily Question of the Day."
+}

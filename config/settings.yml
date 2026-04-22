@@ -1,0 +1,46 @@
+qotd:
+  qotd_enabled:
+    default: false
+    client: true
+  qotd_allowed_groups:
+    type: group_list
+    list_type: compact
+    default: ""
+    allow_any: false
+    refresh: true
+    client: true
+  qotd_post_time:
+    hidden: true
+    default: "09:00"
+    regex: '^([01]\d|2[0-3]):[0-5]\d$'
+  qotd_category_id:
+    hidden: true
+    type: category
+    default: ""
+  qotd_default_tags:
+    hidden: true
+    type: tag_list
+    default: "qotd"
+  qotd_title_template:
+    hidden: true
+    type: text
+    default: "QOTD: {{question}}"
+  qotd_template:
+    hidden: true
+    type: text
+    textarea: true
+    default: |
+      **{{question}}**
+
+      <details><summary>Hint</summary>{{hint}}</details>
+  qotd_ai_agent_id:
+    type: integer
+    default: -1
+  qotd_ai_history_samples:
+    default: 5
+    min: 0
+    max: 50
+  qotd_ai_suggestions_count:
+    default: 3
+    min: 1
+    max: 10

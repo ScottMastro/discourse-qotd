@@ -1,0 +1,31 @@
+en:
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          qotd: "QOTD"
+  js:
+    qotd:
+      title: "Question of the Day"
+      template_label: "Template"
+      template_help: "Placeholders available:"
+      new_entry: "New entry"
+      ask_ai: "Ask AI"
+      fire_now: "Fire now"
+      save: "Save"
+      delete: "Delete"
+      columns:
+        date: "Date"
+        title: "Question"
+        status: "Status"
+        question: "Question"
+      status:
+        scheduled: "Scheduled"
+        published: "Published"
+        skipped: "Skipped"
+      ai:
+        modal_title: "AI Suggestions"
+        loading: "Thinking…"
+        error: "Could not fetch suggestions."
+      errors:
+        forbidden: "You don't have access to QOTD."
